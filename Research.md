@@ -5,7 +5,7 @@ With that in mind I researched other apps and found loads of recipe related apps
 
 ## Development & Technology Research
 ### Spoonacular API
-As the API was the main driving force of my application I began to research the recipe API first in-depth. I found out it is a freemium API which allows for 50 free API calls a day. I also noted the possible API calls that would be useful to me like "Search Recipes by Ingredients", "Search Recipes", "Get Recipe Information", "Get Random Recipes". Each of these calls used a specific URL that parameters could be passed to get results. Below is an example of a search by ingredients call. In my application I will pass in the input ingredients into the ingredients sections with the and (%2C) operator if needed.
+As the API was the main driving force of my application, I began to research the recipe API first in-depth. I found out it is a freemium API which allows for 50 free API calls a day. I also noted the possible API calls that would be useful to me like "Search Recipes by Ingredients", "Search Recipes", "Get Recipe Information", "Get Random Recipes". Each of these calls used a specific URL that parameters could be passed to get results. Below is an example of a search by ingredients call. In my application I will pass in the input ingredients into the ingredient's sections with the and (%2C) operator if needed.
 
 > "https://spoonacular-recipe-food-nutrition-v1.p.rapidapi.com/recipes/findByIngredients?number=5&ranking=1&ignorePantry=false&ingredients=apples%2Cflour%2Csugar"
 
