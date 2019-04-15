@@ -25,7 +25,7 @@ I have designed and developed a “Find My Recipe” Application. Its main featu
 ## Project Requirements
 1.  **Well-designed UI that is fit for purpose and provides a good user experience.**
     - Overall I wanted the design and UI to be simple, intuitive and easy to use throughout. To achieve this I spent a lot of time laying out elements so that they would be easy to access from a mobile device. Below you'll find some of the decisions made to improve user functionality and design.
-    - I placed buttons where they would easily be accessible such as the navigation buttons on the home page. Also the user can easily scroll through pages here as I incorporated tabbed pages.
+    - I placed buttons where they would easily be accessible such as the navigation buttons on the home page. Also the user can easily scroll through pages here as I incorporated tabbed pages. On the Recipe information page, the search button was being covered by the keyboard so to fix this I moved the search button to the top which doesn't look as nice but UI design is more important.
     - I have only included the required information that the user would want such as the recipe title, image and missing ingredients etc for the search results page, so that the user could find out more if they were interested. This is continued on the recipe information page where all the information is laid out how the user would want it E.g image title and recipe information first, then if they were happy they could look at the steps and ingredients below.
     - I also spent time styling the application for example including circular image, graphical image buttons and global styling in the App.xaml file for all elements to give the app a consistent and professional look and feel.
 
