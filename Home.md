@@ -36,6 +36,7 @@ I have designed and developed a “Find My Recipe” Application. Its main featu
   
 3. **Demonstrates appropriate use of the sensors/hardware available on UWP capable devices. These include accelerometer, gyroscope, location services, sound, network service,(connect to server for data), camera, multi touch gestures, pictures, documents. It is not necessary to use multiple sensors, but those used should be documented and justified.**
    - I have incorporated the use of camera functionality using the Media Nuget Plugin. The image taken is then sent as a HTTP request to Google Vision to be scanned. More details and documentation can be found in the "How it works, Research or User Guide" wiki pages. I also incorporated sound functionality on delete of a favourite recipe using the SimpleAudioPlayer nuget package.
+   - **Please note:** As the Search by image section relies fully on Google Visions ability to detect objects in images results may vary and was out of my control. In a real world situation the API can be trained with machine learning to detect specific items, but for this project this was not feasible.
 
 4. **The app must be more than a simple information app.**
    - I have created a dynamic recipe application that allows the user access to 365000 recipes using the ingredients they have, the recipe name or by taking a picture of the ingredients on their kitchen counter. Also the user can save the recipes they like to their favourites along with much more.
