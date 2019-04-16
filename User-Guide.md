@@ -14,6 +14,8 @@ At the bottom is a series of graphical buttons which change to each of the four 
 ## Search by ingredients
 On this page an input box is displayed which allows the user to enter an ingredient to search with. More ingredients can be added by selecting the "ADD" button and a row can be deleted with the "DEL" button (deletes the last row). Once search is pressed then a list of recipes will be returned. (Described further down as similar for each page)
 
+If invalid entries are entered on any of the three search pages then a blank page will be loaded with an error message.
+
 <img src="https://github.com/MatthewSloyan/Mobile-Applications-Development-2-Project/blob/master/Images/SearchByIngredients.JPG" width="300">
 
 ## Search by recipe
